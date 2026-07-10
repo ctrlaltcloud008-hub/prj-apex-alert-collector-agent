@@ -1,0 +1,15 @@
+{
+  "version": "1.2",
+  "incident": {
+    "incident_id": "0.000000000000000000",
+    "scoping_project_id": "apex-494315",
+    "state": "open",
+    "started_at": 1718452800,
+    "summary": "This is a test alert notification from Google Cloud Monitoring.",
+    "resource": { "type": "", "labels": {} },
+    "metric": { "type": "", "labels": {} },
+    "metadata": { "system_labels": {}, "user_labels": {} },
+    "policy_name": "Test policy",
+    "condition_name": "test condition"
+  }
+}

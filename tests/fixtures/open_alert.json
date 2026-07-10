@@ -1,0 +1,47 @@
+{
+  "version": "1.2",
+  "incident": {
+    "incident_id": "0.abcdef123456",
+    "scoping_project_id": "apex-494315",
+    "url": "https://console.cloud.google.com/monitoring/alerting/incidents/0.abcdef123456?project=apex-494315",
+    "started_at": 1718452800,
+    "ended_at": null,
+    "state": "open",
+    "summary": "FFprobe timeout count is above the threshold.",
+    "severity": "Critical",
+    "resource": {
+      "type": "k8s_container",
+      "labels": {
+        "project_id": "apex-494315",
+        "location": "us-central1",
+        "cluster_name": "apex-pipeline",
+        "namespace_name": "apex",
+        "container_name": "prj-apex-probe-service"
+      }
+    },
+    "metric": {
+      "type": "logging.googleapis.com/user/ffprobe_timeout_count",
+      "displayName": "FFprobe timeout count",
+      "labels": {}
+    },
+    "metadata": {
+      "system_labels": {},
+      "user_labels": {
+        "service_name": "prj-apex-probe-service",
+        "pipeline_stage": "VALIDATING"
+      }
+    },
+    "policy_user_labels": {
+      "service_name": "prj-apex-probe-service",
+      "team": "apex",
+      "environment": "development"
+    },
+    "policy_name": "probe-service-high-error-rate",
+    "condition_name": "ffprobe_timeout_count > 0",
+    "threshold_value": "0",
+    "documentation": {
+      "content": "FFprobe timed out reading the source object.",
+      "mime_type": "text/markdown"
+    }
+  }
+}
